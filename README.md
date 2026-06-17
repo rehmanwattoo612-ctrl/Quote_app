@@ -1,2 +1,16 @@
-# Quote_app
-Random Quote Generator is a Flutter-based mobile application that displays inspiring quotes with their authors. A random quote appears when the app launches, and users can generate a new quote by tapping the "New Quote" button. The app features a clean, minimal, and user-friendly interface for an engaging experience.
+# quote_generator_app
+
+A new Flutter project.
+
+## Getting Started
+
+This project is a starting point for a Flutter application.
+
+A few resources to get you started if this is your first Flutter project:
+
+- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
+- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+
+For help getting started with Flutter development, view the
+[online documentation](https://docs.flutter.dev/), which offers tutorials,
+samples, guidance on mobile development, and a full API reference.
